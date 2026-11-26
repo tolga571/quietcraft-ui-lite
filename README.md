@@ -1,5 +1,7 @@
 # QuietCraft UI Lite — Anti-Slop SaaS Design Tokens & Core Components
 
+**[Try the Live Interactive Demo](https://tolga571.github.io/quietcraft-ui-lite/)** · **[Get Pro Kit ($3 w/ code `FIRST50`)](https://jumpertheme.gumroad.com/l/quietcraft-ui-pro/FIRST50)**
+
 ![QuietCraft UI Showcase](assets/showcase.png)
 
 Clean, zero-slop UI starter built with **Graphite neutral ramps**, a strict **4px spacing rhythm**, **hairline borders**, **tabular numerals**, and **drop-in AI agent guardrails** (`AGENTS.md`).
