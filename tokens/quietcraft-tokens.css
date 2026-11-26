@@ -1,0 +1,30 @@
+/* QuietCraft UI Lite — Graphite Neutral Tokens (MIT) */
+:root[data-theme='light'],
+:root {
+  --qc-bg: #fafafa;
+  --qc-surface: #ffffff;
+  --qc-raised: #f4f4f5;
+  --qc-text: #171717;
+  --qc-text-secondary: #525252;
+  --qc-text-muted: #737373;
+  --qc-border: rgba(23, 23, 23, 0.08);
+  --qc-border-strong: rgba(23, 23, 23, 0.14);
+  --qc-accent: #1d4ed8;
+  --qc-positive: #16a34a;
+  --qc-negative: #dc2626;
+  --qc-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root[data-theme='dark'] {
+  --qc-bg: #141415;
+  --qc-surface: #19191b;
+  --qc-raised: #232325;
+  --qc-text: #ededed;
+  --qc-text-secondary: #a1a1a6;
+  --qc-text-muted: #85858b;
+  --qc-border: rgba(237, 237, 237, 0.08);
+  --qc-border-strong: rgba(237, 237, 237, 0.15);
+  --qc-accent: #3b82f6;
+  --qc-positive: #4cc38a;
+  --qc-negative: #e5484d;
+}
